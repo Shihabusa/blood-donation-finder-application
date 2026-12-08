@@ -1,0 +1,13 @@
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+RewriteEngine On
+RewriteRule ^(?:config|core|controllers|models|views|tools|tests)(?:/|$) - [F,L,NC]
+RewriteRule (^|/)\. - [F,L]
+<FilesMatch "(?i)(\.sql$|\.md$|\.env$|\.log$|\.ya?ml$|Dockerfile|\.lock$)">
+ Require all denied
+</FilesMatch>
+RewriteRule ^(css|js|images|fonts|downloads)/(.*)$ public/$1/$2 [L]
+RewriteRule ^icons\.svg$ public/icons.svg [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

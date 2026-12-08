@@ -1,0 +1,8 @@
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+AddType application/javascript .mjs
+RewriteEngine On
+RewriteRule (^|/)\. - [F,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
