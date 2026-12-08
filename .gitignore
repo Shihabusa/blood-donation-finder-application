@@ -1,0 +1,28 @@
+# Live database & admin credentials (সবচেয়ে জরুরি)
+config/local.php
+.env
+.env.*
+
+# SSL certificates & private keys
+*.pem
+*.key
+
+# PHP / Composer dependencies (ভবিষ্যতে ব্যবহার করলে)
+/vendor/
+
+# Logs, cache & temporary files
+*.log
+error_log
+/tmp/
+/cache/
+
+# Windows & IDE/Editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Backup archives
+*.zip
+*.bak
